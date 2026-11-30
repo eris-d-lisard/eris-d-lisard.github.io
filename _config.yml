@@ -1,0 +1,11 @@
+title: eris-d-lisard
+description: Small, cosy games for Android.
+theme: jekyll-theme-minimal
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+include:
+  - app-ads.txt
+exclude:
+  - README.md
