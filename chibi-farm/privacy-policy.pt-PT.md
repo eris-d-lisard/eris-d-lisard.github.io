@@ -8,20 +8,35 @@ Demon Chibi Farm («o jogo») é criado por eris-d-lisard. Esta política explic
 
 ## O que recolhemos
 
-**Nada.** O jogo não recolhe, guarda nem envia qualquer informação pessoal.
+**Não recolhemos nada.** O programador não recebe, guarda nem vê qualquer informação sobre ti.
 
 - Não existem contas, inícios de sessão nem registos.
-- O jogo não utiliza a Internet. Não pede a permissão de acesso à Internet no Android.
 - A tua quinta (moedas, culturas, animais, animais de estimação, mobília) e as tuas definições (idioma, som, brilho e tamanho do texto) são guardadas apenas no teu próprio dispositivo, no armazenamento privado da aplicação. Nunca saem do teu dispositivo e são apagadas quando desinstalas o jogo.
-- O jogo não utiliza análises, rastreio, identificadores de publicidade, localização, contactos, câmara, microfone nem quaisquer outros dados do dispositivo.
+- O jogo em si não utiliza análises nem rastreio, e não pede acesso à tua localização, contactos, câmara, microfone ou ficheiros.
 
-## Publicidade
+## Anúncios de bónus opcionais (Google AdMob)
 
-A versão atual do jogo não contém anúncios. Se forem adicionados anúncios opcionais com recompensa numa atualização futura, esta política será atualizada antes do lançamento dessa versão para explicar o que o fornecedor de anúncios recolhe e como podes recusar.
+O painel de Bónus diário permite-te ver um anúncio curto em troca de uma pequena recompensa no jogo. Os anúncios são totalmente opcionais e só começam quando tocas em «Ver anúncio». O jogo nunca mostra anúncios em nenhum outro momento.
+
+Estes anúncios são fornecidos pelo **Google AdMob**. O serviço de anúncios só arranca depois de tocares em «Ver anúncio» pela primeira vez. Se nunca vires um anúncio de bónus, nada é enviado à Google. Depois de o usares, o software de anúncios da Google no jogo pode recolher e partilhar com a Google o seguinte, para publicidade, análises e prevenção de fraude:
+
+- o endereço IP do teu dispositivo, que pode ser usado para estimar a tua localização aproximada
+- o ID de publicidade e o ID do conjunto de aplicações do teu dispositivo
+- a forma como interages com os anúncios (por exemplo, visualizações e toques)
+- informações de diagnóstico, como registos de falhas e desempenho da aplicação
+
+Estes dados são enviados encriptados. O programador não os recebe. A Google trata-os segundo as suas próprias políticas: [Como a Google utiliza as informações de aplicações que usam os seus serviços](https://policies.google.com/technologies/partner-sites?hl=pt-PT) e a [Política de Privacidade da Google](https://policies.google.com/privacy?hl=pt-PT).
+
+**As tuas escolhas:**
+- **Não uses os anúncios de bónus.** Podes jogar o jogo todo sem eles.
+- **Muda o teu consentimento.** Se vives no Espaço Económico Europeu, no Reino Unido ou na Suíça, o jogo pede o teu consentimento antes do primeiro anúncio. Podes mudar a tua escolha a qualquer momento em Menu → Definições → Opções de privacidade.
+- **Repõe ou elimina o teu ID de publicidade.** No Android, vai a Definições → Privacidade → Anúncios (o nome pode variar consoante o dispositivo). Aí também podes desativar os anúncios personalizados.
+
+Os anúncios estão limitados a conteúdo adequado a toda a família (classificação de anúncios «PG» da Google ou inferior).
 
 ## Crianças
 
-O jogo não recolhe conscientemente qualquer informação de ninguém, incluindo crianças com menos de 13 anos.
+O jogo destina-se a jogadores com 13 anos ou mais. Não recolhe conscientemente qualquer informação de crianças com menos de 13 anos.
 
 ## Alterações
 

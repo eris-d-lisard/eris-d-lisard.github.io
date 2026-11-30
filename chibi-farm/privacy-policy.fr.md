@@ -8,20 +8,35 @@ Demon Chibi Farm (« le jeu ») est créé par eris-d-lisard. Cette politique ex
 
 ## Ce que nous collectons
 
-**Rien.** Le jeu ne collecte, ne conserve et n'envoie aucune information personnelle.
+**Nous ne collectons rien.** Le développeur ne reçoit, ne conserve et ne voit aucune information te concernant.
 
 - Il n'y a ni compte, ni connexion, ni inscription.
-- Le jeu n'utilise pas Internet. Il ne demande pas l'autorisation d'accès à Internet sur Android.
 - Ta ferme (pièces, cultures, animaux, compagnons, meubles) et tes réglages (langue, son, luminosité et taille du texte) sont enregistrés uniquement sur ton propre appareil, dans le stockage privé de l'application. Ils ne quittent jamais ton appareil, et la désinstallation du jeu les supprime.
-- Le jeu n'utilise pas d'outils d'analyse, de suivi, d'identifiants publicitaires, de localisation, de contacts, d'appareil photo, de micro ni aucune autre donnée de l'appareil.
+- Le jeu lui-même n'utilise ni outils d'analyse ni suivi, et il ne demande pas accès à ta position, tes contacts, ton appareil photo, ton micro ou tes fichiers.
 
-## Publicité
+## Pubs bonus facultatives (Google AdMob)
 
-La version actuelle du jeu ne contient aucune publicité. Si des publicités facultatives avec récompense sont ajoutées dans une future mise à jour, cette politique sera mise à jour avant la sortie de cette version pour expliquer ce que le fournisseur publicitaire collecte et comment le refuser.
+Le panneau Bonus du jour te permet de regarder une courte pub en échange d'une petite récompense dans le jeu. Les pubs sont entièrement facultatives et ne se lancent que lorsque tu appuies sur « Regarder la pub ». Le jeu n'affiche jamais de pub à un autre moment.
+
+Ces pubs sont fournies par **Google AdMob**. Le service publicitaire ne démarre qu'après ta première pression sur « Regarder la pub ». Si tu ne regardes jamais de pub bonus, rien n'est envoyé à Google. Une fois que tu l'as utilisé, le logiciel publicitaire de Google intégré au jeu peut collecter et partager avec Google les informations suivantes, à des fins de publicité, d'analyse et de prévention de la fraude :
+
+- l'adresse IP de ton appareil, qui peut servir à estimer ta position approximative
+- l'identifiant publicitaire et l'identifiant d'ensemble d'applications de ton appareil
+- ta façon d'interagir avec les pubs (par exemple les vues et les appuis)
+- des informations de diagnostic comme les rapports de plantage et les performances de l'application
+
+Ces données sont envoyées de façon chiffrée. Le développeur ne les reçoit pas. Google les traite selon ses propres règles : [Comment Google utilise les informations des applications qui utilisent ses services](https://policies.google.com/technologies/partner-sites?hl=fr) et les [Règles de confidentialité de Google](https://policies.google.com/privacy?hl=fr).
+
+**Tes choix :**
+- **N'utilise pas les pubs bonus.** Tout le jeu peut se jouer sans elles.
+- **Modifie ton consentement.** Si tu vis dans l'Espace économique européen, au Royaume-Uni ou en Suisse, le jeu te demande ton consentement avant la première pub. Tu peux changer ton choix à tout moment dans Menu → Réglages → Choix de confidentialité.
+- **Réinitialise ou supprime ton identifiant publicitaire.** Sur Android, va dans Paramètres → Confidentialité → Annonces (le nom peut varier selon l'appareil). Tu peux aussi y désactiver les annonces personnalisées.
+
+Les pubs sont limitées à un contenu familial (classification publicitaire « PG » de Google ou inférieure).
 
 ## Enfants
 
-Le jeu ne collecte sciemment aucune information auprès de quiconque, y compris les enfants de moins de 13 ans.
+Le jeu est destiné aux joueurs de 13 ans et plus. Il ne collecte sciemment aucune information auprès d'enfants de moins de 13 ans.
 
 ## Modifications
 
