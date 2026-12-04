@@ -1,8 +1,8 @@
 # Demon Chibi Farm: Política de privacidade
 
-_Última atualização: 30 de novembro de 2026_
+_Última atualização: 4 de dezembro de 2026_
 
-Também disponível em: [English](privacy-policy.md) · [Français](privacy-policy.fr.md) · [Deutsch](privacy-policy.de.md) · [Español](privacy-policy.es.md) · [Português (Brasil)](privacy-policy.pt-BR.md)
+Também disponível em: [English](privacy-policy.md) · [Français](privacy-policy.fr.md) · [Deutsch](privacy-policy.de.md) · [Español](privacy-policy.es.md) · [Português (Brasil)](privacy-policy.pt-BR.md) · [Български](privacy-policy.bg.md) · [Català](privacy-policy.ca.md) · [Čeština](privacy-policy.cs.md) · [Dansk](privacy-policy.da.md) · [Nederlands](privacy-policy.nl.md) · [Eesti](privacy-policy.et.md) · [Suomi](privacy-policy.fi.md) · [Ελληνικά](privacy-policy.el.md) · [Hrvatski](privacy-policy.hr.md) · [Magyar](privacy-policy.hu.md) · [Íslenska](privacy-policy.is.md) · [Italiano](privacy-policy.it.md) · [Latviešu](privacy-policy.lv.md) · [Lietuvių](privacy-policy.lt.md) · [Norsk](privacy-policy.no.md) · [Polski](privacy-policy.pl.md) · [Română](privacy-policy.ro.md) · [Slovenčina](privacy-policy.sk.md) · [Slovenščina](privacy-policy.sl.md) · [Svenska](privacy-policy.sv.md) · [Српски](privacy-policy.sr.md) · [Русский](privacy-policy.ru.md) · [Українська](privacy-policy.uk.md) · [Türkçe](privacy-policy.tr.md) · [简体中文](privacy-policy.zh-CN.md) · [日本語](privacy-policy.ja.md)
 
 Demon Chibi Farm («o jogo») é criado por eris-d-lisard. Esta política explica o que acontece às tuas informações quando jogas.
 
@@ -44,6 +44,6 @@ Se esta política mudar, a versão atualizada será publicada neste mesmo endere
 
 ## Contacto
 
-Questões sobre esta política: **lisa.young.work@gmail.com**
+Questões sobre esta política: **demon.chibi.farm@gmail.com**
 
 _Em caso de divergência, prevalece a versão em inglês._

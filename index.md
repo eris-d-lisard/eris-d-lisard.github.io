@@ -12,4 +12,4 @@ Small, cosy games for Android.
 
 ## Contact
 
-**lisa.young.work@gmail.com**
+**demon.chibi.farm@gmail.com**
